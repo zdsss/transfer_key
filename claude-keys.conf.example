@@ -1,0 +1,20 @@
+# Claude Code API Keys 配置模板
+#
+# 使用说明：
+# 1. 复制此文件为 claude-keys.conf
+# 2. 填入你的实际 API keys
+# 3. 格式：名称|API_KEY|BASE_URL
+# 4. 如果不需要修改 BASE_URL，第三个字段可以留空
+#
+# 示例：
+
+# 默认代理|sk-951031ea-xxxx-xxxx-xxxx-xxxxxxxxxxxx|https://mg.aid.pub/claude-proxy
+# 官方 API|sk-ant-api03-xxxx|https://api.anthropic.com
+# 备用账号|sk-ant-api03-yyyy|https://backup-proxy.com
+# 测试账号|sk-test-xxxx|
+
+# 注意：
+# - 每行一个配置
+# - 以 # 开头的行会被忽略
+# - 空行会被忽略
+# - 名称中可以包含空格和中文
